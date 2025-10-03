@@ -1,0 +1,17 @@
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_dao.deps.json
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_dao.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_dao.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_entity.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_exception.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_entity.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\bin\Debug\net8.0\Insurance_exception.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.AssemblyInfo.cs
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insuranc.E813BCE2.Up2Date
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\refint\Insurance_dao.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\Insurance_dao.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_dao\obj\Debug\net8.0\ref\Insurance_dao.dll

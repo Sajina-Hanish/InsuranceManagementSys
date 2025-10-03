@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{985FC79C-FF5A-4768-AB71-D20917004C23}|CodingAssessment2\\CodingAssessment2.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\codingassessment2\\mainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{985FC79C-FF5A-4768-AB71-D20917004C23}|CodingAssessment2\\CodingAssessment2.csproj|solutionrelative:codingassessment2\\mainmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3902B274-539E-49E8-9434-E12701894A51}|Insurance_util\\Insurance_util.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_util\\dbpropertyutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3902B274-539E-49E8-9434-E12701894A51}|Insurance_util\\Insurance_util.csproj|solutionrelative:insurance_util\\dbpropertyutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3902B274-539E-49E8-9434-E12701894A51}|Insurance_util\\Insurance_util.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_util\\dbconnutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3902B274-539E-49E8-9434-E12701894A51}|Insurance_util\\Insurance_util.csproj|solutionrelative:insurance_util\\dbconnutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\dbconfig.properties||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:dbconfig.properties||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|solutionrelative:insurance_entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_entity\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|solutionrelative:insurance_entity\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|solutionrelative:insurance_entity\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_entity\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|solutionrelative:insurance_entity\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_entity\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}|Insurance_entity\\Insurance_entity.csproj|solutionrelative:insurance_entity\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}|Insurance_exception\\Insurance_exception.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_exception\\policynotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}|Insurance_exception\\Insurance_exception.csproj|solutionrelative:insurance_exception\\policynotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303B20E4-38B8-40A3-9205-CBA882C9AF3E}|Insurance_dao\\Insurance_dao.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_dao\\ipolicyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303B20E4-38B8-40A3-9205-CBA882C9AF3E}|Insurance_dao\\Insurance_dao.csproj|solutionrelative:insurance_dao\\ipolicyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303B20E4-38B8-40A3-9205-CBA882C9AF3E}|Insurance_dao\\Insurance_dao.csproj|c:\\users\\dell\\source\\repos\\codingassessment2\\insurance_dao\\insuranceserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303B20E4-38B8-40A3-9205-CBA882C9AF3E}|Insurance_dao\\Insurance_dao.csproj|solutionrelative:insurance_dao\\insuranceserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbconfig.properties",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\dbconfig.properties",
+              "RelativeDocumentMoniker": "dbconfig.properties",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\dbconfig.properties",
+              "RelativeToolTip": "dbconfig.properties",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-04-11T10:32:25.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPolicyService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_dao\\IPolicyService.cs",
+              "RelativeDocumentMoniker": "Insurance_dao\\IPolicyService.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_dao\\IPolicyService.cs",
+              "RelativeToolTip": "Insurance_dao\\IPolicyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:40:05.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Payment.cs",
+              "RelativeDocumentMoniker": "Insurance_entity\\Payment.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Payment.cs",
+              "RelativeToolTip": "Insurance_entity\\Payment.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:34:18.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Claim.cs",
+              "RelativeDocumentMoniker": "Insurance_entity\\Claim.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Claim.cs",
+              "RelativeToolTip": "Insurance_entity\\Claim.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA7wCAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:19:15.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Policy.cs",
+              "RelativeDocumentMoniker": "Insurance_entity\\Policy.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Policy.cs",
+              "RelativeToolTip": "Insurance_entity\\Policy.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBoAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:15:26.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainModule.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\CodingAssessment2\\MainModule.cs",
+              "RelativeDocumentMoniker": "CodingAssessment2\\MainModule.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\CodingAssessment2\\MainModule.cs",
+              "RelativeToolTip": "CodingAssessment2\\MainModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:06:48.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Client.cs",
+              "RelativeDocumentMoniker": "Insurance_entity\\Client.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\Client.cs",
+              "RelativeToolTip": "Insurance_entity\\Client.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:08:57.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\User.cs",
+              "RelativeDocumentMoniker": "Insurance_entity\\User.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_entity\\User.cs",
+              "RelativeToolTip": "Insurance_entity\\User.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:08:08.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBPropertyUtil.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_util\\DBPropertyUtil.cs",
+              "RelativeDocumentMoniker": "Insurance_util\\DBPropertyUtil.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_util\\DBPropertyUtil.cs",
+              "RelativeToolTip": "Insurance_util\\DBPropertyUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:48:12.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBConnUtil.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_util\\DBConnUtil.cs",
+              "RelativeDocumentMoniker": "Insurance_util\\DBConnUtil.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_util\\DBConnUtil.cs",
+              "RelativeToolTip": "Insurance_util\\DBConnUtil.cs",
+              "ViewState": "AgIAAAAAAAAAeW/KBUgswAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:49:18.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InsuranceServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_dao\\InsuranceServiceImpl.cs",
+              "RelativeDocumentMoniker": "Insurance_dao\\InsuranceServiceImpl.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_dao\\InsuranceServiceImpl.cs",
+              "RelativeToolTip": "Insurance_dao\\InsuranceServiceImpl.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:41:11.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PolicyNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_exception\\PolicyNotFoundException.cs",
+              "RelativeDocumentMoniker": "Insurance_exception\\PolicyNotFoundException.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\CodingAssessment2\\Insurance_exception\\PolicyNotFoundException.cs",
+              "RelativeToolTip": "Insurance_exception\\PolicyNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T09:42:42.793Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

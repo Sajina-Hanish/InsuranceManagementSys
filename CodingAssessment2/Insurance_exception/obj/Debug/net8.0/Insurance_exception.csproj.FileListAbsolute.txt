@@ -1,0 +1,12 @@
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\bin\Debug\net8.0\Insurance_exception.deps.json
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\bin\Debug\net8.0\Insurance_exception.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\bin\Debug\net8.0\Insurance_exception.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.AssemblyInfo.cs
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\refint\Insurance_exception.dll
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\Insurance_exception.pdb
+C:\Users\Dell\source\repos\CodingAssessment2\Insurance_exception\obj\Debug\net8.0\ref\Insurance_exception.dll

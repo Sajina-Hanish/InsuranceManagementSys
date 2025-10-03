@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Insurance_entity">
+      <HintPath>..\Insurance_entity\bin\Debug\net8.0\Insurance_entity.dll</HintPath>
+    </Reference>
+    <Reference Include="Insurance_exception">
+      <HintPath>..\Insurance_exception\bin\Debug\net8.0\Insurance_exception.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

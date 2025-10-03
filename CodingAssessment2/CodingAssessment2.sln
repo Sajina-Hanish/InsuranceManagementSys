@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodingAssessment2", "CodingAssessment2\CodingAssessment2.csproj", "{985FC79C-FF5A-4768-AB71-D20917004C23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Insurance_entity", "Insurance_entity\Insurance_entity.csproj", "{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Insurance_dao", "Insurance_dao\Insurance_dao.csproj", "{303B20E4-38B8-40A3-9205-CBA882C9AF3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Insurance_exception", "Insurance_exception\Insurance_exception.csproj", "{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Insurance_util", "Insurance_util\Insurance_util.csproj", "{3902B274-539E-49E8-9434-E12701894A51}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		dbconfig.properties = dbconfig.properties
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{985FC79C-FF5A-4768-AB71-D20917004C23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{985FC79C-FF5A-4768-AB71-D20917004C23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{985FC79C-FF5A-4768-AB71-D20917004C23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{985FC79C-FF5A-4768-AB71-D20917004C23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DEFA880-3BB8-4C9F-AD83-A5ECE4D7FFB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{303B20E4-38B8-40A3-9205-CBA882C9AF3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{303B20E4-38B8-40A3-9205-CBA882C9AF3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{303B20E4-38B8-40A3-9205-CBA882C9AF3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{303B20E4-38B8-40A3-9205-CBA882C9AF3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{446DED9C-9E8E-4F7F-9DEB-D977DD6EC706}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3902B274-539E-49E8-9434-E12701894A51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3902B274-539E-49E8-9434-E12701894A51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3902B274-539E-49E8-9434-E12701894A51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3902B274-539E-49E8-9434-E12701894A51}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {994E5C42-7794-4117-B9C0-88E79C9DB29D}
+	EndGlobalSection
+EndGlobal
